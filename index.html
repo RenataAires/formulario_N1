@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário</title>
+</head>
+<body>
+    <header>
+        <h2>Formulário</h2>
+    </header>
+    <main>
+
+        <!--form: é o container principal do formulário. Ele guarda todos os campos
+        do formulário. Action: este atributo define o destino dos dados do formulário-->
+    
+        <form action="">
+            <fieldset>
+
+                <legend>Preencha os campos abaixo</legend>
+
+                <div>
+                    <label for="">Nome:</label>
+                    <input type="text" name="nome" id="nome" placeholder="Digite seu nome" required>
+                </div>
+
+                <div>
+                    <label for ="email">E-mail:</label>
+                    <input type="email" name="email" id="email" placeholder="Digite seu e-mail" required>
+                </div>
+                
+                <div>
+
+                    <label for="senha">Senha</label>
+                    <input type="password" name="senha" id="senha" placeholder="Digite sua senha" required>
+                </div>
+
+                <div>
+                    <label for="data">Data de nascimento</label>
+                    <input type="date" name="data" id="data">
+                </div>
+
+                <div>
+                    <label for="estado">Estado:</label>
+
+                        <select name="estado" id="estado">
+                            <option value="Nenhum">Nenhum</option>
+                            <option value="AC">AC</option>
+                            <option value="RJ">RJ</option>
+                            <option value="SP">SP</option>
+                            <option value="GO">GO</option>
+                            <option value="DF">DF</option>
+                            <option value="AM">AM</option>
+                            <option value="RS">RS</option>
+                            <option value="PA">PA</option>
+                            <option value="MT">MT</option>
+                            <option value="BA">BA</option>
+                            <option value="MG">MG</option>
+                            <option value="PE">PE</option>
+                            <option value="CE">CE</option>
+                            <option value="AL">AL</option>
+                            <option value="SC">SC</option>
+                            <option value="PR">PR</option>
+                            <option value="SE">SE</option>
+                            <option value="TO">TO</option>
+                            <option value="RR">RR</option>
+                            <option value="AP">AP</option>
+                            <option value="ES">ES</option>
+                            <option value="MA">MA</option>
+                            <option value="PI">PI</option>
+                            <option value="RN">RN</option>
+                            <option value="PB">PB</option>
+                            <option value="RO">RO</option>
+                        </select>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Selecione o que você deseja:</legend>
+
+                <div>
+                    <input type="checkbox" name="camera" id="camera">
+                    <label for="camera">Ligar a câmera</label>
+                </div>
+
+                <div>
+                    <input type="checkbox" name="microfone" id="microfone">
+                    <label for="microfone">Ligar o microfone</label> 
+                </div>
+
+                <div>
+                    <input type="checkbox" name="" id="">
+                    <label for="">Ter acesso ao chat</label>  
+                </div>       
+            </fieldset>
+
+            <fieldset>
+                <legend>Slecione seu gênero:</legend>
+
+                <div>
+                    <input type="radio" name="genero" id="masculino">
+                     <label for="masculino">Masculino</label>
+                </div>
+
+                <div>
+                    <input type="radio" name="genero" id="feminino">
+                    <label for="feminino">Feminino</label>
+                </div>
+
+                <div>
+                    <input type="radio" name="genero" id="naoInformar">
+                    <label for="naoInformar">Prefiro não informar</label>
+                </div>
+            </fieldset>
+
+        </form>
+    </main>
+</body>
+</html>
